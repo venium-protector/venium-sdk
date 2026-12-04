@@ -1,0 +1,15 @@
+[package]
+name = "venium-sdk"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Official Rust SDK for Venium native Windows protection"
+license = "Proprietary"
+
+[dependencies]
+
+[features]
+default = ["static-sdk"]
+static-sdk = []
+dynamic-sdk = []
+plain = []
